@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasheda | Credit Remedi — Faith, Finance &amp; High-Value Living</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts with safe system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'Cambria', '"Times New Roman"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF7F2',
+                        cream: '#F2ECE2',
+                        espresso: '#231C18',
+                        mocha: '#4D3F38',
+                        champagne: '#A88248',
+                        champagneLight: '#D8BC8E',
+                        blush: '#C89288',
+                        blushSoft: '#F0E2DF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #231C18;
+            overflow-x: hidden;
+        }
+        .editorial-border {
+            border: 1px solid rgba(35, 28, 24, 0.14);
+        }
+        .champagne-gradient {
+            background: linear-gradient(135deg, #D2B27C 0%, #B8925A 55%, #98733F 100%);
+        }
+        .floating-card {
+            box-shadow: 0 20px 45px -15px rgba(35, 28, 24, 0.14);
+        }
+        .inline-icon {
+            width: 1.125rem;
+            height: 1.125rem;
+            flex-shrink: 0;
+        }
+        .inline-icon-sm {
+            width: 1rem;
+            height: 1rem;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-blushSoft selection:text-espresso">
+
+    <!-- Inline SVG Icon Definitions (zero external icon-script failure points) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+        <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7"></path><path d="M7 7h10v10"></path>
+        </symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line>
+        </symbol>
+        <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+        </symbol>
+        <symbol id="icon-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 6 9 17l-5-5"></path>
+        </symbol>
+        <symbol id="icon-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path>
+        </symbol>
+        <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"></path>
+        </symbol>
+        <symbol id="icon-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"></path>
+        </symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.25l2.95 5.98 6.6.96-4.77 4.65 1.13 6.57L12 17.3l-5.91 3.11 1.13-6.57-4.77-4.65 6.6-.96L12 2.25z"></path>
+        </symbol>
+        <symbol id="icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6 9 6 6 6-6"></path>
+        </symbol>
+        <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+        </symbol>
+    </svg>
+
+    <!-- 1. Sticky Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-espresso/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#top" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full border border-champagne flex items-center justify-center bg-cream group-hover:bg-espresso group-hover:text-ivory transition-colors">
+                        <span class="font-serif font-bold text-xl leading-none">R</span>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-serif font-bold text-lg sm:text-2xl tracking-tight text-espresso">
+                            Rasheda <span class="text-champagne font-normal">|</span> Credit Remedi
+                        </span>
+                        <span class="text-[10px] uppercase tracking-[0.2em] text-mocha mt-0.5">@shedatalksbi</span>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-mocha" aria-label="Primary navigation">
+                    <a href="#about" class="hover:text-champagne transition-colors">Experience</a>
+                    <a href="#credit-repair" class="hover:text-champagne transition-colors">Credit Repair</a>
+                    <a href="#mentorship" class="hover:text-champagne transition-colors">Mentorship</a>
+                    <a href="#loans" class="hover:text-champagne transition-colors">Loans</a>
+                    <a href="#reviews" class="hover:text-champagne transition-colors">Reviews</a>
+                    <a href="#faq" class="hover:text-champagne transition-colors">FAQ</a>
+                    <a href="#contact" class="hover:text-champagne transition-colors">Contact</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-espresso text-ivory text-sm font-semibold hover:bg-champagne transition-colors">
+                        <span>Book / Apply</span>
+                        <svg class="inline-icon-sm"><use href="#icon-arrow-up-right"></use></svg>
+                    </a>
+                    <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu"
+                        class="lg:hidden p-2.5 rounded-full border border-espresso/20 text-espresso hover:bg-cream transition-colors">
+                        <svg class="inline-icon"><use href="#icon-menu"></use></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-b border-espresso/10 px-4 pt-2 pb-6 space-y-1">
+            <a href="#about" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">Experience &amp; Pillars</a>
+            <a href="#credit-repair" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">Credit Repair ($95–$125)</a>
+            <a href="#mentorship" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">Mentorship ($200–$350)</a>
+            <a href="#loans" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">Loan Readiness</a>
+            <a href="#reviews" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">Reviews &amp; Milestones</a>
+            <a href="#faq" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">FAQ</a>
+            <a href="#contact" class="block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream">Contact &amp; Intake</a>
+        </div>
+    </header>
+
+    <!-- 2. Editorial Hero -->
+    <main id="top">
+        <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-28 overflow-hidden">
+            <div class="absolute top-12 right-0 w-[520px] h-[520px] rounded-full bg-blushSoft blur-[110px] pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-[420px] h-[420px] rounded-full bg-champagneLight/35 blur-[110px] pointer-events-none"></div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cream border border-champagne/40 text-mocha text-xs sm:text-sm font-medium mb-7">
+                            <span class="w-2 h-2 rounded-full bg-champagne"></span>
+                            <span>@shedatalksbi &bull; Faith | Finance | Food | Funny Think peaces</span>
+                        </div>
+
+                        <h1 class="font-serif font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.03] tracking-tight text-espresso mb-6">
+                            Reset Your Credit.<br>
+                            <span class="italic font-medium text-champagne">Elevate Your Routine.</span><br>
+                            Walk in Faith.
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-mocha leading-relaxed max-w-xl mb-9">
+                            Clear credit sweep education, charge-off &amp; eviction guidance, mentorship, and loan-readiness support from <strong class="text-espresso font-semibold">Rasheda</strong> and <strong class="text-espresso font-semibold">Credit Remedi</strong>—grounded in big sister wisdom and high-value daily habits.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-9">
+                            <a href="#credit-repair" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-espresso text-ivory font-semibold text-sm sm:text-base hover:bg-champagne transition-colors">
+                                <span>Credit Repair ($95–$125)</span>
+                                <svg class="inline-icon-sm"><use href="#icon-arrow-right"></use></svg>
+                            </a>
+                            <a href="#mentorship" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-espresso/25 text-espresso font-semibold text-sm sm:text-base hover:bg-cream transition-colors">
+                                <span>Mentorship ($200–$350)</span>
+                            </a>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-mocha">
+                            <a href="tel:+12702454155" class="inline-flex items-center gap-2 hover:text-champagne transition-colors">
+                                <svg class="inline-icon-sm text-champagne"><use href="#icon-phone"></use></svg>
+                                <span>+1 270-245-4155</span>
+                            </a>
+                            <a href="mailto:thecreditassist468@gmail.com" class="inline-flex items-center gap-2 hover:text-champagne transition-colors">
+                                <svg class="inline-icon-sm text-champagne"><use href="#icon-mail"></use></svg>
+                                <span>thecreditassist468@gmail.com</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 relative">
+                        <div class="relative mx-auto max-w-md">
+                            <div class="bg-espresso text-ivory rounded-[2.25rem] p-9 sm:p-11 editorial-border relative overflow-hidden floating-card">
+                                <div class="relative text-center">
+                                    <span class="text-[11px] uppercase tracking-[0.26em] text-champagneLight font-semibold">Official Editorial Hub</span>
+                                    <div class="w-28 h-28 mx-auto my-7 rounded-full border border-champagneLight/60 flex items-center justify-center bg-white/5">
+                                        <span class="font-serif italic text-6xl text-champagneLight">R</span>
+                                    </div>
+                                    <h2 class="font-serif text-3xl font-semibold tracking-wide text-ivory">Credit Remedi</h2>
+                                    <p class="text-sm text-ivory/80 mt-2 italic font-serif">&ldquo;Stop talking so much when God has planted the seed.&rdquo;</p>
+                                    <div class="mt-8 pt-6 border-t border-white/15 flex items-center justify-between text-xs text-ivory/85">
+                                        <a href="https://www.creditremedi.store" target="_blank" rel="noopener noreferrer" class="hover:text-champagneLight transition-colors">
+                                            www.creditremedi.store
+                                        </a>
+                                        <a href="https://www.tiktok.com/@shedatalksbi" target="_blank" rel="noopener noreferrer" class="hover:text-champagneLight transition-colors">
+                                            @shedatalksbi
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="hidden sm:flex items-center gap-3 bg-ivory editorial-border rounded-2xl px-4 py-3 floating-card absolute -top-5 -right-5">
+                                <div class="w-9 h-9 rounded-xl bg-blushSoft flex items-center justify-center text-espresso">
+                                    <svg class="inline-icon-sm"><use href="#icon-sparkles"></use></svg>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-espresso">Score Milestones ≤ 800</div>
+                                    <div class="text-[11px] text-mocha">700 &bull; 757 &bull; 770 &bull; 780 &bull; 795 &bull; 800</div>
+                                </div>
+                            </div>
+
+                            <div class="hidden sm:flex items-center gap-3 bg-ivory editorial-border rounded-2xl px-4 py-3 floating-card absolute -bottom-5 -left-5">
+                                <div class="w-9 h-9 rounded-xl bg-cream flex items-center justify-center text-champagne">
+                                    <svg class="inline-icon-sm"><use href="#icon-crown"></use></svg>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-espresso">Charlotte, NC Roots</div>
+                                    <div class="text-[11px] text-mocha">Berrys Hair community nod</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About Rasheda, Experience & 4 Pillars -->
+        <section id="about" class="py-24 bg-cream/70 border-y border-espresso/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                    <div class="max-w-2xl">
+                        <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagne">About Rasheda &bull; Experience</span>
+                        <h2 class="font-serif font-bold text-4xl sm:text-5xl text-espresso mt-3 leading-tight">
+                            Years of Practical <span class="italic text-champagne">Credit &amp; Funding</span> Guidance
+                        </h2>
+                    </div>
+                    <p class="text-sm sm:text-base text-mocha max-w-md leading-relaxed">
+                        Rasheda brings hands-on experience helping clients audit credit reports, organize disputes, strengthen business and work credibility, and prepare for loan applications—paired with a nod to <strong>Berrys Hair in Charlotte, NC</strong>.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <article class="bg-ivory editorial-border rounded-3xl p-7">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">Pillar 01 &bull; Finance</span>
+                        <h3 class="font-serif font-bold text-2xl text-espresso mt-2 mb-2">Credit Remedi</h3>
+                        <p class="text-sm text-mocha leading-relaxed">30-day credit sweep education, charge-off reviews, eviction guidance, and loan-readiness checks.</p>
+                    </article>
+                    <article class="bg-ivory editorial-border rounded-3xl p-7">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">Pillar 02 &bull; Faith</span>
+                        <h3 class="font-serif font-bold text-2xl text-espresso mt-2 mb-2">Faith &amp; Discipline</h3>
+                        <p class="text-sm text-mocha leading-relaxed">Stewardship, patience, and quiet execution while your credit and business foundation catches up.</p>
+                    </article>
+                    <article class="bg-ivory editorial-border rounded-3xl p-7">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">Pillar 03 &bull; Lifestyle</span>
+                        <h3 class="font-serif font-bold text-2xl text-espresso mt-2 mb-2">Food &amp; Routines</h3>
+                        <p class="text-sm text-mocha leading-relaxed">High-value daily habits, budgeting rhythm, and community roots connected to Berrys Hair (Charlotte, NC).</p>
+                    </article>
+                    <article class="bg-ivory editorial-border rounded-3xl p-7">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">Pillar 04 &bull; Culture</span>
+                        <h3 class="font-serif font-bold text-2xl text-espresso mt-2 mb-2">Funny Think peaces</h3>
+                        <p class="text-sm text-mocha leading-relaxed">Honest big sister commentary that makes credit literacy memorable, relatable, and easy to apply.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Credit Repair Packages ($95, $105, $125) -->
+        <section id="credit-repair" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagne">Credit Repair Packages</span>
+                    <h2 class="font-serif font-bold text-4xl sm:text-5xl text-espresso mt-3 mb-4">
+                        Structured Score <span class="italic text-champagne">Restoration</span>
+                    </h2>
+                    <p class="text-mocha text-sm sm:text-base">
+                        Choose the tier that matches your credit report goals. Every option pre-selects cleanly in the intake form below.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+                    <div class="bg-ivory editorial-border hover:border-champagne rounded-3xl p-8 flex flex-col transition-colors">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-mocha">Starter Package</span>
+                        <h3 class="font-serif font-bold text-3xl text-espresso mt-2">Credit Sweep Starter</h3>
+                        <div class="flex items-baseline gap-1 mt-4 mb-5">
+                            <span class="text-lg font-semibold text-mocha">$</span>
+                            <span class="font-serif font-bold text-5xl text-espresso">95</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-espresso mb-8 flex-1">
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check"></use></svg><span>3-bureau report walkthrough &amp; error checklist</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check"></use></svg><span>Initial dispute &amp; inquiry organization</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check"></use></svg><span>30-day utilization target plan</span></li>
+                        </ul>
+                        <button type="button" data-interest="Credit Repair - Starter Package ($95)"
+                            class="select-pathway-btn w-full py-3.5 rounded-full border border-espresso text-espresso font-semibold text-sm hover:bg-espresso hover:text-ivory transition-colors cursor-pointer">
+                            Select Starter ($95)
+                        </button>
+                    </div>
+
+                    <div class="bg-ivory editorial-border hover:border-champagne rounded-3xl p-8 flex flex-col transition-colors">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">Standard Package</span>
+                        <h3 class="font-serif font-bold text-3xl text-espresso mt-2">Targeted Restoration</h3>
+                        <div class="flex items-baseline gap-1 mt-4 mb-5">
+                            <span class="text-lg font-semibold text-mocha">$</span>
+                            <span class="font-serif font-bold text-5xl text-espresso">105</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-espresso mb-8 flex-1">
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check"></use></svg><span><strong>Everything in Starter ($95)</strong></span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check"></use></svg><span>Charge-off &amp; collections dispute roadmap</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check"></use></svg><span>Eviction &amp; tenant-screening review steps</span></li>
+                        </ul>
+                        <button type="button" data-interest="Credit Repair - Standard Package ($105)"
+                            class="select-pathway-btn w-full py-3.5 rounded-full border border-espresso text-espresso font-semibold text-sm hover:bg-espresso hover:text-ivory transition-colors cursor-pointer">
+                            Select Standard ($105)
+                        </button>
+                    </div>
+
+                    <div class="bg-espresso text-ivory rounded-3xl p-8 flex flex-col relative shadow-xl lg:-translate-y-2">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full champagne-gradient text-espresso text-[11px] font-bold uppercase tracking-widest whitespace-nowrap">
+                            Most Popular
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagneLight mt-2">Premium Package</span>
+                        <h3 class="font-serif font-bold text-3xl text-ivory mt-2">Full Remedi &amp; Readiness</h3>
+                        <div class="flex items-baseline gap-1 mt-4 mb-5">
+                            <span class="text-lg font-semibold text-champagneLight">$</span>
+                            <span class="font-serif font-bold text-5xl text-ivory">125</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-ivory/90 mb-8 flex-1">
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagneLight mt-0.5"><use href="#icon-check"></use></svg><span><strong>Everything in Standard ($105)</strong></span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagneLight mt-0.5"><use href="#icon-check"></use></svg><span>Multi-round escalation &amp; goodwill templates</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagneLight mt-0.5"><use href="#icon-check"></use></svg><span>Work, housing &amp; loan-readiness audit</span></li>
+                        </ul>
+                        <button type="button" data-interest="Credit Repair - Premium Package ($125)"
+                            class="select-pathway-btn w-full py-3.5 rounded-full champagne-gradient text-espresso font-bold text-sm hover:brightness-110 transition-all cursor-pointer">
+                            Select Premium ($125)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Mentorship Packages ($200, $250, $350) -->
+        <section id="mentorship" class="py-24 bg-cream/70 border-y border-espresso/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagne">Mentorship Packages</span>
+                    <h2 class="font-serif font-bold text-4xl sm:text-5xl text-espresso mt-3 mb-4">
+                        Learn the <span class="italic text-champagne">System</span> 1-on-1
+                    </h2>
+                    <p class="text-mocha text-sm sm:text-base">
+                        Practical coaching for individuals, operators, and business owners who want repeatable credit and funding skills.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+                    <div class="bg-ivory editorial-border hover:border-champagne rounded-3xl p-8 flex flex-col transition-colors">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-mocha">Tier 1 Mentorship</span>
+                        <h3 class="font-serif font-bold text-3xl text-espresso mt-2">Foundation Coaching</h3>
+                        <div class="flex items-baseline gap-1 mt-4 mb-5">
+                            <span class="text-lg font-semibold text-mocha">$</span>
+                            <span class="font-serif font-bold text-5xl text-espresso">200</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-espresso mb-8 flex-1">
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-sparkles"></use></svg><span>Report literacy &amp; bureau dispute fundamentals</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-sparkles"></use></svg><span>Personal credit &amp; high-value routine setup</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-sparkles"></use></svg><span>Direct Q&amp;A session with Rasheda</span></li>
+                        </ul>
+                        <button type="button" data-interest="Mentorship - Tier 1 ($200)"
+                            class="select-pathway-btn w-full py-3.5 rounded-full border border-espresso text-espresso font-semibold text-sm hover:bg-espresso hover:text-ivory transition-colors cursor-pointer">
+                            Book Tier 1 ($200)
+                        </button>
+                    </div>
+
+                    <div class="bg-ivory editorial-border hover:border-champagne rounded-3xl p-8 flex flex-col transition-colors">
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">Tier 2 Mentorship</span>
+                        <h3 class="font-serif font-bold text-3xl text-espresso mt-2">Growth &amp; Business</h3>
+                        <div class="flex items-baseline gap-1 mt-4 mb-5">
+                            <span class="text-lg font-semibold text-mocha">$</span>
+                            <span class="font-serif font-bold text-5xl text-espresso">250</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-espresso mb-8 flex-1">
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-sparkles"></use></svg><span><strong>Everything in Tier 1 ($200)</strong></span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-sparkles"></use></svg><span>Business credit positioning &amp; tradeline structure</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-sparkles"></use></svg><span>Follow-up audit &amp; accountability check-in</span></li>
+                        </ul>
+                        <button type="button" data-interest="Mentorship - Tier 2 ($250)"
+                            class="select-pathway-btn w-full py-3.5 rounded-full border border-espresso text-espresso font-semibold text-sm hover:bg-espresso hover:text-ivory transition-colors cursor-pointer">
+                            Book Tier 2 ($250)
+                        </button>
+                    </div>
+
+                    <div class="bg-espresso text-ivory rounded-3xl p-8 flex flex-col relative shadow-xl lg:-translate-y-2">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full champagne-gradient text-espresso text-[11px] font-bold uppercase tracking-widest whitespace-nowrap">
+                            Executive VIP
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-[0.18em] text-champagneLight mt-2">Tier 3 Mentorship</span>
+                        <h3 class="font-serif font-bold text-3xl text-ivory mt-2">Funding &amp; Scale</h3>
+                        <div class="flex items-baseline gap-1 mt-4 mb-5">
+                            <span class="text-lg font-semibold text-champagneLight">$</span>
+                            <span class="font-serif font-bold text-5xl text-ivory">350</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-ivory/90 mb-8 flex-1">
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagneLight mt-0.5"><use href="#icon-crown"></use></svg><span>Personal + business credit &amp; loan readiness plan</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagneLight mt-0.5"><use href="#icon-crown"></use></svg><span>Underwriting prep &amp; lender-fit walkthrough</span></li>
+                            <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagneLight mt-0.5"><use href="#icon-crown"></use></svg><span>Priority phone &amp; email guidance</span></li>
+                        </ul>
+                        <button type="button" data-interest="Mentorship - Tier 3 ($350)"
+                            class="select-pathway-btn w-full py-3.5 rounded-full champagne-gradient text-espresso font-bold text-sm hover:brightness-110 transition-all cursor-pointer">
+                            Book Tier 3 ($350)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Loan Application & Funding Readiness -->
+        <section id="loans" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-espresso text-ivory rounded-[2.25rem] p-8 sm:p-12 lg:p-14">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <div class="lg:col-span-7">
+                            <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagneLight">Loan Application &amp; Funding Readiness</span>
+                            <h2 class="font-serif font-bold text-4xl sm:text-5xl mt-3 mb-4 leading-tight">
+                                Preparing to Apply for a Loan? <span class="italic text-champagneLight">Audit First.</span>
+                            </h2>
+                            <p class="text-ivory/85 text-sm sm:text-base leading-relaxed mb-6">
+                                Reduce avoidable denials and unnecessary inquiries. We help applicants organize personal loan readiness, work or business revenue summaries, debt-to-income ratios, and bureau cleanups before applying.
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm mb-8">
+                                <div class="bg-white/5 border border-white/15 rounded-2xl p-4">
+                                    <div class="font-semibold text-champagneLight">Personal Loan Prep</div>
+                                    <p class="text-xs text-ivory/80 mt-1">Utilization targets, recent inquiry review &amp; payment consistency.</p>
+                                </div>
+                                <div class="bg-white/5 border border-white/15 rounded-2xl p-4">
+                                    <div class="font-semibold text-champagneLight">Business &amp; Work Readiness</div>
+                                    <p class="text-xs text-ivory/80 mt-1">Income documentation, entity cleanliness &amp; lender-fit notes.</p>
+                                </div>
+                            </div>
+                            <button type="button" data-interest="Loan Application & Funding Readiness Intake"
+                                class="select-pathway-btn inline-flex items-center gap-2 px-7 py-3.5 rounded-full champagne-gradient text-espresso font-bold text-sm hover:brightness-110 transition-all cursor-pointer">
+                                <span>Start Loan Readiness Intake</span>
+                                <svg class="inline-icon-sm"><use href="#icon-arrow-right"></use></svg>
+                            </button>
+                        </div>
+                        <div class="lg:col-span-5 bg-ivory text-espresso rounded-3xl p-7">
+                            <div class="text-xs uppercase tracking-[0.2em] font-semibold text-champagne mb-2">Pre-Application Checklist</div>
+                            <h3 class="font-serif font-bold text-2xl mb-4">Before You Submit</h3>
+                            <ul class="space-y-3 text-sm text-mocha">
+                                <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check-circle"></use></svg><span>Confirm accuracy across all 3 credit bureaus</span></li>
+                                <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check-circle"></use></svg><span>Organize proof of work or business cash flow</span></li>
+                                <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check-circle"></use></svg><span>Bring revolving balances into a healthy range</span></li>
+                                <li class="flex items-start gap-2.5"><svg class="inline-icon-sm text-champagne mt-0.5"><use href="#icon-check-circle"></use></svg><span>Match loan amount to realistic monthly cash flow</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Filterable Client Reviews & Milestones (Capped at 800) -->
+        <section id="reviews" class="py-24 bg-cream/70 border-y border-espresso/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagne">Client Reviews &amp; Milestones</span>
+                    <h2 class="font-serif font-bold text-4xl sm:text-5xl text-espresso mt-3 mb-4">
+                        Work, Business, Loans &amp; <span class="italic text-champagne">Mentorship</span>
+                    </h2>
+                    <p class="text-mocha text-sm sm:text-base">
+                        Illustrative positive client reviews highlighting score progress capped at <strong>800</strong> (700, 757, 770, 780, 795, 800).
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-2 mb-10" id="review-filters" role="tablist" aria-label="Filter reviews by category">
+                    <button type="button" data-filter="all" class="review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-espresso text-ivory cursor-pointer" aria-pressed="true">All</button>
+                    <button type="button" data-filter="business" class="review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-ivory border border-espresso/15 text-espresso hover:border-champagne cursor-pointer" aria-pressed="false">Work &amp; Business</button>
+                    <button type="button" data-filter="scores" class="review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-ivory border border-espresso/15 text-espresso hover:border-champagne cursor-pointer" aria-pressed="false">Credit Score</button>
+                    <button type="button" data-filter="loans" class="review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-ivory border border-espresso/15 text-espresso hover:border-champagne cursor-pointer" aria-pressed="false">Loans</button>
+                    <button type="button" data-filter="mentorship" class="review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-ivory border border-espresso/15 text-espresso hover:border-champagne cursor-pointer" aria-pressed="false">Mentorship</button>
+                </div>
+
+                <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+                <p class="text-center text-xs text-mocha max-w-3xl mx-auto mt-9 leading-relaxed">
+                    Disclaimer: Reviews shown are illustrative examples representing common client themes; credit scores are capped at 800, and individual credit, business, and loan approval results vary.
+                </p>
+            </div>
+        </section>
+
+        <!-- 8. FAQ Accordion -->
+        <section id="faq" class="py-24">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14">
+                    <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagne">Helpful Answers</span>
+                    <h2 class="font-serif font-bold text-4xl sm:text-5xl text-espresso mt-3">Frequently Asked <span class="italic text-champagne">Questions</span></h2>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="faq-item bg-cream/65 editorial-border rounded-2xl overflow-hidden">
+                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-cream transition-colors cursor-pointer" aria-expanded="false">
+                            <span class="font-semibold text-espresso text-sm sm:text-base">Which Credit Repair package should I pick ($95, $105, or $125)?</span>
+                            <svg class="inline-icon text-champagne transition-transform duration-300"><use href="#icon-chevron-down"></use></svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 pt-2 text-sm text-mocha leading-relaxed border-t border-espresso/10">
+                            Starter ($95) fits basic report organization, Standard ($105) adds charge-off and eviction review guidance, and Premium ($125) covers multi-round escalation plus work, housing, and loan-readiness prep.
+                        </div>
+                    </div>
+
+                    <div class="faq-item bg-cream/65 editorial-border rounded-2xl overflow-hidden">
+                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-cream transition-colors cursor-pointer" aria-expanded="false">
+                            <span class="font-semibold text-espresso text-sm sm:text-base">How do the Mentorship tiers ($200, $250, $350) differ?</span>
+                            <svg class="inline-icon text-champagne transition-transform duration-300"><use href="#icon-chevron-down"></use></svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 pt-2 text-sm text-mocha leading-relaxed border-t border-espresso/10">
+                            Tier 1 ($200) focuses on credit report mastery and routines, Tier 2 ($250) adds business credit and accountability check-ins, and Tier 3 ($350) includes full loan-readiness walkthroughs and priority support.
+                        </div>
+                    </div>
+
+                    <div class="faq-item bg-cream/65 editorial-border rounded-2xl overflow-hidden">
+                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-cream transition-colors cursor-pointer" aria-expanded="false">
+                            <span class="font-semibold text-espresso text-sm sm:text-base">Can you help me prepare before applying for a loan?</span>
+                            <svg class="inline-icon text-champagne transition-transform duration-300"><use href="#icon-chevron-down"></use></svg>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 pt-2 text-sm text-mocha leading-relaxed border-t border-espresso/10">
+                            Yes. We help you review bureau accuracy, organize work or business cash-flow records, and plan utilization before submitting loan applications.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Booking & Loan Intake Form -->
+        <section id="contact" class="py-24 bg-cream/70 border-t border-espresso/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5">
+                        <span class="text-xs uppercase tracking-[0.22em] font-semibold text-champagne">Direct Contact</span>
+                        <h2 class="font-serif font-bold text-4xl sm:text-5xl text-espresso mt-3 mb-5 leading-tight">
+                            Work With <span class="italic text-champagne">Rasheda</span>
+                        </h2>
+                        <p class="text-sm sm:text-base text-mocha leading-relaxed mb-8">
+                            Use the form to validate your request and launch a pre-filled Email, SMS/Text, or copied summary directly to Rasheda.
+                        </p>
+
+                        <div class="space-y-4">
+                            <a href="mailto:thecreditassist468@gmail.com" class="flex items-center gap-4 bg-ivory editorial-border hover:border-champagne rounded-2xl p-5 transition-colors">
+                                <div class="w-11 h-11 rounded-xl bg-cream flex items-center justify-center text-champagne">
+                                    <svg class="inline-icon"><use href="#icon-mail"></use></svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <div class="text-[11px] uppercase tracking-wider text-mocha font-semibold">Email</div>
+                                    <div class="text-espresso font-semibold text-sm sm:text-base truncate">thecreditassist468@gmail.com</div>
+                                </div>
+                            </a>
+
+                            <a href="tel:+12702454155" class="flex items-center gap-4 bg-ivory editorial-border hover:border-champagne rounded-2xl p-5 transition-colors">
+                                <div class="w-11 h-11 rounded-xl bg-cream flex items-center justify-center text-champagne">
+                                    <svg class="inline-icon"><use href="#icon-phone"></use></svg>
+                                </div>
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-wider text-mocha font-semibold">Phone / SMS</div>
+                                    <div class="text-espresso font-semibold text-sm sm:text-base">+1 270-245-4155</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <div class="bg-ivory editorial-border rounded-3xl p-8 sm:p-10 floating-card">
+                            <h3 class="font-serif font-bold text-3xl text-espresso mb-2">Booking &amp; Loan Readiness Intake</h3>
+                            <p class="text-sm text-mocha mb-6">All fields are validated instantly before generating your summary and actions.</p>
+
+                            <form id="inquiry-form" novalidate class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-mocha mb-2">Full Name *</label>
+                                        <input type="text" id="name" name="name" required placeholder="Your full name"
+                                            class="w-full px-4 py-3.5 rounded-xl bg-cream/65 border border-espresso/20 text-espresso placeholder-mocha/60 focus:outline-none focus:border-champagne">
+                                    </div>
+                                    <div>
+                                        <label for="contactInfo" class="block text-xs font-semibold uppercase tracking-wider text-mocha mb-2">Email or Phone *</label>
+                                        <input type="text" id="contactInfo" name="contactInfo" required placeholder="you@email.com or +1 555-0100"
+                                            class="w-full px-4 py-3.5 rounded-xl bg-cream/65 border border-espresso/20 text-espresso placeholder-mocha/60 focus:outline-none focus:border-champagne">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="interestSelect" class="block text-xs font-semibold uppercase tracking-wider text-mocha mb-2">Package / Service *</label>
+                                        <select id="interestSelect" name="interest"
+                                            class="w-full px-4 py-3.5 rounded-xl bg-cream/65 border border-espresso/20 text-espresso focus:outline-none focus:border-champagne">
+                                            <optgroup label="Credit Repair Packages">
+                                                <option value="Credit Repair - Starter Package ($95)">Starter Package — $95</option>
+                                                <option value="Credit Repair - Standard Package ($105)">Standard Package — $105</option>
+                                                <option value="Credit Repair - Premium Package ($125)">Premium Package — $125</option>
+                                            </optgroup>
+                                            <optgroup label="Mentorship Packages">
+                                                <option value="Mentorship - Tier 1 ($200)">Tier 1 Mentorship — $200</option>
+                                                <option value="Mentorship - Tier 2 ($250)">Tier 2 Mentorship — $250</option>
+                                                <option value="Mentorship - Tier 3 ($350)">Tier 3 Mentorship — $350</option>
+                                            </optgroup>
+                                            <optgroup label="Loans & General">
+                                                <option value="Loan Application & Funding Readiness Intake" selected>Loan Application &amp; Funding Readiness</option>
+                                            </optgroup>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="loanGoal" class="block text-xs font-semibold uppercase tracking-wider text-mocha mb-2">Loan / Goal Focus</label>
+                                        <select id="loanGoal" name="loanGoal"
+                                            class="w-full px-4 py-3.5 rounded-xl bg-cream/65 border border-espresso/20 text-espresso focus:outline-none focus:border-champagne">
+                                            <option value="Personal Loan Readiness">Personal Loan Readiness</option>
+                                            <option value="Business / Work Funding Prep">Business / Work Funding Prep</option>
+                                            <option value="Housing / Auto Approval Prep">Housing / Auto Approval Prep</option>
+                                            <option value="Credit Score Restoration">Credit Score Restoration</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-mocha mb-2">Notes / Target Loan Amount</label>
+                                    <textarea id="message" name="message" rows="3" placeholder="Share your goals, timeline, or questions..."
+                                        class="w-full px-4 py-3.5 rounded-xl bg-cream/65 border border-espresso/20 text-espresso placeholder-mocha/60 focus:outline-none focus:border-champagne resize-none"></textarea>
+                                </div>
+
+                                <p id="form-error" class="hidden text-sm font-medium text-red-800 bg-red-50 border border-red-200 rounded-xl px-4 py-3" role="alert"></p>
+
+                                <button type="submit"
+                                    class="w-full py-4 rounded-full bg-espresso text-ivory font-semibold text-sm sm:text-base hover:bg-champagne transition-colors cursor-pointer">
+                                    Validate &amp; Prepare Request
+                                </button>
+                            </form>
+
+                            <div id="form-summary" class="hidden mt-6 p-6 rounded-2xl bg-cream border border-champagne/50 space-y-4">
+                                <div class="flex items-center justify-between gap-2">
+                                    <h4 class="font-serif font-bold text-2xl text-espresso">Request Summary Ready</h4>
+                                    <span id="copy-status" class="text-xs font-semibold text-champagne"></span>
+                                </div>
+                                <pre id="summary-text" class="text-xs sm:text-sm text-espresso bg-ivory editorial-border rounded-xl p-4 whitespace-pre-wrap font-sans"></pre>
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                    <a id="mailto-action" href="#" class="py-3 px-4 rounded-full bg-espresso text-ivory text-xs sm:text-sm font-semibold text-center hover:bg-champagne transition-colors">
+                                        Send Email
+                                    </a>
+                                    <a id="sms-action" href="#" class="py-3 px-4 rounded-full border border-espresso text-espresso text-xs sm:text-sm font-semibold text-center hover:bg-ivory transition-colors inline-flex items-center justify-center gap-1.5">
+                                        <svg class="inline-icon-sm"><use href="#icon-message"></use></svg>
+                                        <span>Send SMS</span>
+                                    </a>
+                                    <button type="button" id="copy-action" class="py-3 px-4 rounded-full champagne-gradient text-espresso text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-1.5 cursor-pointer">
+                                        <svg class="inline-icon-sm"><use href="#icon-copy"></use></svg>
+                                        <span>Copy Summary</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 10. Footer -->
+    <footer class="bg-espresso text-ivory py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="font-serif font-bold text-2xl">Rasheda <span class="text-champagneLight">|</span> Credit Remedi</div>
+                <p class="text-xs text-ivory/75 mt-1">@shedatalksbi &bull; www.creditremedi.store &bull; thecreditassist468@gmail.com &bull; +1 270-245-4155</p>
+            </div>
+            <p class="text-xs text-ivory/70 max-w-md">
+                Educational guidance only. Results vary; credit score milestones are capped at 800. &copy; <span id="year"></span> Credit Remedi.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            'use strict';
+
+            // Year
+            const yearEl = document.getElementById('year');
+            if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+            // Mobile menu
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function () {
+                    const isOpen = !mobileMenu.classList.contains('hidden');
+                    mobileMenu.classList.toggle('hidden', isOpen);
+                    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+                });
+                mobileMenu.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        mobileMenu.classList.add('hidden');
+                        menuBtn.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
+
+            // Reviews data (strictly capped at 800)
+            const reviews = [
+                { cat: 'business', tag: 'Business & Work', name: 'Kendra M.', quote: 'This helped me with my business over here more than any program I tried. Good, amazing, and practical for my day-to-day work.' },
+                { cat: 'scores', tag: '700 → 800 Cap', name: 'Simone D.', quote: 'Started far lower and climbed to 700, 757, and right up to the 800 ceiling with a clear dispute routine.' },
+                { cat: 'loans', tag: 'Loan Readiness', name: 'Devon H.', quote: 'Before applying for a loan, Rasheda walked me through my utilization and income notes so I felt ready instead of guessing.' },
+                { cat: 'mentorship', tag: 'Mentorship', name: 'Camille R.', quote: 'The mentorship is so good—calm, structured, and easy to apply. No fluff, just real credit literacy.' },
+                { cat: 'scores', tag: '770 & 780 Milestones', name: 'Tasha L.', quote: 'Watching my profile move past 700 into the 770 and 780 range gave me real confidence for upcoming approvals.' },
+                { cat: 'loans', tag: '795 & Funding Prep', name: 'Nadia P.', quote: 'Reaching 795 (capped at 800) and organizing my paperwork made my loan conversation much smoother.' }
+            ];
+
+            const reviewsGrid = document.getElementById('reviews-grid');
+            const filterBtns = Array.from(document.querySelectorAll('.review-filter-btn'));
+
+            function renderReviews(filter) {
+                if (!reviewsGrid) return;
+                const list = filter === 'all' ? reviews : reviews.filter(function (r) { return r.cat === filter; });
+                const stars = '<div class="flex items-center gap-0.5 text-champagne" aria-label="5 out of 5 stars">' +
+                    '<svg class="inline-icon-sm"><use href="#icon-star"></use></svg>'.repeat(5) + '</div>';
+
+                reviewsGrid.innerHTML = list.map(function (r) {
+                    return (
+                        '<article class="bg-ivory editorial-border rounded-3xl p-7 flex flex-col justify-between">' +
+                            '<div>' +
+                                '<div class="flex items-center justify-between gap-2 mb-4">' +
+                                    stars +
+                                    '<span class="px-2.5 py-1 rounded-full bg-cream text-[11px] font-semibold text-mocha">' + r.tag + '</span>' +
+                                '</div>' +
+                                '<p class="font-serif italic text-xl leading-snug text-espresso">&ldquo;' + r.quote + '&rdquo;</p>' +
+                            '</div>' +
+                            '<div class="mt-6 pt-4 border-t border-espresso/10 flex items-center justify-between text-xs text-mocha">' +
+                                '<span class="font-semibold text-espresso">' + r.name + '</span>' +
+                                '<span>Illustrative Client Feedback</span>' +
+                            '</div>' +
+                        '</article>'
+                    );
+                }).join('');
+            }
+
+            filterBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const filter = btn.getAttribute('data-filter') || 'all';
+                    filterBtns.forEach(function (b) {
+                        const active = b === btn;
+                        b.setAttribute('aria-pressed', String(active));
+                        b.className = active
+                            ? 'review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-espresso text-ivory cursor-pointer'
+                            : 'review-filter-btn px-4 py-2.5 rounded-full text-xs font-semibold bg-ivory border border-espresso/15 text-espresso hover:border-champagne cursor-pointer';
+                    });
+                    renderReviews(filter);
+                });
+            });
+            renderReviews('all');
+
+            // Package selector buttons -> smooth scroll & select
+            const interestSelect = document.getElementById('interestSelect');
+            const contactSection = document.getElementById('contact');
+            document.querySelectorAll('.select-pathway-btn').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const chosen = btn.getAttribute('data-interest');
+                    if (chosen && interestSelect) {
+                        interestSelect.value = chosen;
+                    }
+                    if (contactSection) {
+                        contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+
+            // FAQ accordion
+            document.querySelectorAll('.faq-toggle').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const item = btn.closest('.faq-item');
+                    if (!item) return;
+                    const content = item.querySelector('.faq-content');
+                    const icon = btn.querySelector('svg');
+                    if (!content) return;
+                    const willOpen = content.classList.contains('hidden');
+
+                    document.querySelectorAll('.faq-content').forEach(function (c) { c.classList.add('hidden'); });
+                    document.querySelectorAll('.faq-toggle').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+                    document.querySelectorAll('.faq-toggle svg').forEach(function (s) { s.classList.remove('rotate-180'); });
+
+                    if (willOpen) {
+                        content.classList.remove('hidden');
+                        btn.setAttribute('aria-expanded', 'true');
+                        if (icon) icon.classList.add('rotate-180');
+                    }
+                });
+            });
+
+            // Form validation + mailto / SMS / copy summary
+            const form = document.getElementById('inquiry-form');
+            const errorEl = document.getElementById('form-error');
+            const summaryBox = document.getElementById('form-summary');
+            const summaryText = document.getElementById('summary-text');
+            const mailtoAction = document.getElementById('mailto-action');
+            const smsAction = document.getElementById('sms-action');
+            const copyAction = document.getElementById('copy-action');
+            const copyStatus = document.getElementById('copy-status');
+
+            function showError(msg) {
+                if (!errorEl) return;
+                errorEl.textContent = msg;
+                errorEl.classList.remove('hidden');
+            }
+
+            if (form) {
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    if (errorEl) errorEl.classList.add('hidden');
+
+                    const name = (document.getElementById('name')?.value || '').trim();
+                    const contact = (document.getElementById('contactInfo')?.value || '').trim();
+                    const pkg = interestSelect ? interestSelect.value : '';
+                    const goal = (document.getElementById('loanGoal')?.value || '').trim();
+                    const notes = (document.getElementById('message')?.value || '').trim();
+
+                    if (name.length < 2) {
+                        showError('Please enter your full name (at least 2 characters).');
+                        return;
+                    }
+                    const looksLikeEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+                    const looksLikePhone = /[0-9]{7,}/.test(contact.replace(/\D/g, ''));
+                    if (!looksLikeEmail && !looksLikePhone) {
+                        showError('Please enter a valid email address or phone number.');
+                        return;
+                    }
+
+                    const lines = [
+                        'Name: ' + name,
+                        'Contact: ' + contact,
+                        'Package / Service: ' + pkg,
+                        'Loan / Goal Focus: ' + goal,
+                        'Notes: ' + (notes || 'None provided')
+                    ].join('\n');
+
+                    if (summaryText) summaryText.textContent = lines;
+                    if (mailtoAction) {
+                        mailtoAction.href = 'mailto:thecreditassist468@gmail.com?subject=' +
+                            encodeURIComponent('Credit Remedi Request: ' + pkg) +
+                            '&body=' + encodeURIComponent(lines);
+                    }
+                    if (smsAction) {
+                        smsAction.href = 'sms:+12702454155?body=' + encodeURIComponent(lines);
+                    }
+                    if (copyStatus) copyStatus.textContent = '';
+                    if (summaryBox) {
+                        summaryBox.classList.remove('hidden');
+                        summaryBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    }
+                });
+            }
+
+            if (copyAction && summaryText) {
+                copyAction.addEventListener('click', function () {
+                    const text = summaryText.textContent || '';
+                    if (!text) return;
+
+                    function done() {
+                        if (copyStatus) copyStatus.textContent = 'Copied!';
+                    }
+
+                    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                        navigator.clipboard.writeText(text).then(done).catch(fallbackCopy);
+                    } else {
+                        fallbackCopy();
+                    }
+
+                    function fallbackCopy() {
+                        const ta = document.createElement('textarea');
+                        ta.value = text;
+                        ta.setAttribute('readonly', '');
+                        ta.style.position = 'fixed';
+                        ta.style.opacity = '0';
+                        document.body.appendChild(ta);
+                        ta.select();
+                        try { document.execCommand('copy'); done(); } catch (_) {}
+                        document.body.removeChild(ta);
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
